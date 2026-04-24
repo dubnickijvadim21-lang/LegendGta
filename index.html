@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legend GTA</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #000;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: orange;
+}
+
+.menu a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: orange;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1519681393784-d120267933ba') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: orange;
+    color: black;
+    padding: 15px 40px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff9900;
+}
+
+/* SERVERS */
+.servers {
+    padding: 50px;
+    text-align: center;
+}
+
+.server-box {
+    background: #1a1a1a;
+    margin: 20px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 15px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    margin-top: 50px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div class="logo">Legend GTA</div>
+    <div class="menu">
+        <a href="#">Головна</a>
+        <a href="#">Сервери</a>
+        <a href="#">Донат</a>
+        <a href="#">Форум</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Legend GTA</h1>
+    <p>Український Role Play сервер</p>
+    <a href="#" class="btn">Скачати лаунчер</a>
+</div>
+
+<!-- SERVERS -->
+<div class="servers">
+    <h2>Наші сервери</h2>
+
+    <div class="server-box">
+        <h3>Server 1</h3>
+        <p>Онлайн: 245 / 1000</p>
+    </div>
+
+    <div class="server-box">
+        <h3>Server 2</h3>
+        <p>Онлайн: 180 / 1000</p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 Legend GTA | Всі права захищені
+</div>
+
+</body>
+</html>
